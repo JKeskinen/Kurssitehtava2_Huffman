@@ -1,0 +1,1 @@
+Hei! Olen tässä miettinyt että opinko koskaan Huffman-koodin saloja. Tässä sitä kuitenkin ollaan ja yritetään selvittää kurssitehtävän muodossa. Kiitos kurssista!
